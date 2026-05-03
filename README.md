@@ -1,2 +1,2 @@
-# traduccion
-traductor
+# Translation
+translator
